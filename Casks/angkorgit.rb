@@ -1,6 +1,6 @@
 cask "angkorgit" do
-  version "0.28.0"
-  sha256 "a784e3f71a6793fc933e414976c57f9575273e4769f63d494fff03a931b36e69"
+  version "0.29.0"
+  sha256 "8c4ab0ea215c9b19deb2fa346a73398ed64672d94b4478c10d8c3d792af6c05f"
 
   url "https://github.com/cheat2001/angkorgit/releases/download/v#{version}/AngKorGit_#{version}_universal.dmg"
   name "AngKorGit"
